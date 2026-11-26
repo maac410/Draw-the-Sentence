@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "W-N1",
+    "type": "noun",
+    "en": "Dog",
+    "es": "Perro"
+  },
+  {
+    "id": "W-N2",
+    "type": "noun",
+    "en": "Cat",
+    "es": "Gato"
+  },
+  {
+    "id": "W-N3",
+    "type": "noun",
+    "en": "House",
+    "es": "Casa"
+  },
+  {
+    "id": "W-N4",
+    "type": "noun",
+    "en": "Book",
+    "es": "Libro"
+  },
+  {
+    "id": "W-N5",
+    "type": "noun",
+    "en": "Car",
+    "es": "Automóvil"
+  },
+  {
+    "id": "W-N6",
+    "type": "noun",
+    "en": "Table",
+    "es": "Mesa"
+  },
+  {
+    "id": "W-N7",
+    "type": "noun",
+    "en": "Chair",
+    "es": "Silla"
+  },
+  {
+    "id": "W-N8",
+    "type": "noun",
+    "en": "School",
+    "es": "Escuela"
+  },
+  {
+    "id": "W-N9",
+    "type": "noun",
+    "en": "Teacher",
+    "es": "Profesor"
+  },
+  {
+    "id": "W-N10",
+    "type": "noun",
+    "en": "Student",
+    "es": "Estudiante"
+  },
+  {
+    "id": "W-N11",
+    "type": "noun",
+    "en": "Water",
+    "es": "Agua"
+  },
+  {
+    "id": "W-N12",
+    "type": "noun",
+    "en": "Food",
+    "es": "Comida"
+  },
+  {
+    "id": "W-N13",
+    "type": "noun",
+    "en": "Apple",
+    "es": "Manzana"
+  },
+  {
+    "id": "W-N14",
+    "type": "noun",
+    "en": "Friend",
+    "es": "Amigo"
+  },
+  {
+    "id": "W-N15",
+    "type": "noun",
+    "en": "Family",
+    "es": "Familia"
+  },
+  {
+    "id": "W-N16",
+    "type": "noun",
+    "en": "City",
+    "es": "Ciudad"
+  },
+  {
+    "id": "W-N17",
+    "type": "noun",
+    "en": "Country",
+    "es": "País"
+  },
+  {
+    "id": "W-N18",
+    "type": "noun",
+    "en": "Computer",
+    "es": "Computador"
+  },
+  {
+    "id": "W-N19",
+    "type": "noun",
+    "en": "Phone",
+    "es": "Teléfono"
+  },
+  {
+    "id": "W-N20",
+    "type": "noun",
+    "en": "Garden",
+    "es": "Jardín"
+  }
+]

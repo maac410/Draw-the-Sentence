@@ -1,0 +1,143 @@
+
+[
+  {
+    "id": "W-V1",
+    "type": "verb",
+    "tense": "present",
+    "en": "Kick",
+    "es": "Patear"
+  },
+  {
+    "id": "W-V2",
+    "type": "verb",
+    "tense": "present",
+    "en": "Run",
+    "es": "Correr"
+  },
+  {
+    "id": "W-V3",
+    "type": "verb",
+    "tense": "present",
+    "en": "Walk",
+    "es": "Caminar"
+  },
+  {
+    "id": "W-V4",
+    "type": "verb",
+    "tense": "present",
+    "en": "Eat",
+    "es": "Comer"
+  },
+  {
+    "id": "W-V5",
+    "type": "verb",
+    "tense": "present",
+    "en": "Drink",
+    "es": "Beber"
+  },
+  {
+    "id": "W-V6",
+    "type": "verb",
+    "tense": "present",
+    "en": "Sleep",
+    "es": "Dormir"
+  },
+  {
+    "id": "W-V7",
+    "type": "verb",
+    "tense": "present",
+    "en": "Read",
+    "es": "Leer"
+  },
+  {
+    "id": "W-V8",
+    "type": "verb",
+    "tense": "present",
+    "en": "Write",
+    "es": "Escribir"
+  },
+  {
+    "id": "W-V9",
+    "type": "verb",
+    "tense": "present",
+    "en": "Speak",
+    "es": "Hablar"
+  },
+  {
+    "id": "W-V10",
+    "type": "verb",
+    "tense": "present",
+    "en": "Listen",
+    "es": "Escuchar"
+  },
+  {
+    "id": "W-V11",
+    "type": "verb",
+    "tense": "present",
+    "en": "See",
+    "es": "Ver"
+  },
+  {
+    "id": "W-V12",
+    "type": "verb",
+    "tense": "present",
+    "en": "Watch",
+    "es": "Mirar"
+  },
+  {
+    "id": "W-V13",
+    "type": "verb",
+    "tense": "present",
+    "en": "Buy",
+    "es": "Comprar"
+  },
+  {
+    "id": "W-V14",
+    "type": "verb",
+    "tense": "present",
+    "en": "Sell",
+    "es": "Vender"
+  },
+  {
+    "id": "W-V15",
+    "type": "verb",
+    "tense": "present",
+    "en": "Open",
+    "es": "Abrir"
+  },
+  {
+    "id": "W-V16",
+    "type": "verb",
+    "tense": "present",
+    "en": "Close",
+    "es": "Cerrar"
+  },
+  {
+    "id": "W-V17",
+    "type": "verb",
+    "tense": "present",
+    "en": "Work",
+    "es": "Trabajar"
+  },
+  {
+    "id": "W-V18",
+    "type": "verb",
+    "tense": "present",
+    "en": "Study",
+    "es": "Estudiar"
+  },
+  {
+    "id": "W-V19",
+    "type": "verb",
+    "tense": "present",
+    "en": "Play",
+    "es": "Jugar"
+  },
+  {
+    "id": "W-V20",
+    "type": "verb",
+    "tense": "present",
+    "en": "Think",
+    "es": "Pensar"
+  }
+]

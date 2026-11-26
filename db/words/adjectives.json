@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "W-ADJ1",
+    "type": "adjective",
+    "en": "Delicious",
+    "es": "Delicioso"
+  },
+  {
+    "id": "W-ADJ2",
+    "type": "adjective",
+    "en": "Beautiful",
+    "es": "Hermoso"
+  },
+  {
+    "id": "W-ADJ3",
+    "type": "adjective",
+    "en": "Ugly",
+    "es": "Feo"
+  },
+  {
+    "id": "W-ADJ4",
+    "type": "adjective",
+    "en": "Happy",
+    "es": "Feliz"
+  },
+  {
+    "id": "W-ADJ5",
+    "type": "adjective",
+    "en": "Sad",
+    "es": "Triste"
+  },
+  {
+    "id": "W-ADJ6",
+    "type": "adjective",
+    "en": "Angry",
+    "es": "Enojado"
+  },
+  {
+    "id": "W-ADJ7",
+    "type": "adjective",
+    "en": "Big",
+    "es": "Grande"
+  },
+  {
+    "id": "W-ADJ8",
+    "type": "adjective",
+    "en": "Small",
+    "es": "Pequeño"
+  },
+  {
+    "id": "W-ADJ9",
+    "type": "adjective",
+    "en": "Tall",
+    "es": "Alto"
+  },
+  {
+    "id": "W-ADJ10",
+    "type": "adjective",
+    "en": "Short",
+    "es": "Bajo / Corto"
+  },
+  {
+    "id": "W-ADJ11",
+    "type": "adjective",
+    "en": "Fast",
+    "es": "Rápido"
+  },
+  {
+    "id": "W-ADJ12",
+    "type": "adjective",
+    "en": "Slow",
+    "es": "Lento"
+  },
+  {
+    "id": "W-ADJ13",
+    "type": "adjective",
+    "en": "Expensive",
+    "es": "Costoso"
+  },
+  {
+    "id": "W-ADJ14",
+    "type": "adjective",
+    "en": "Cheap",
+    "es": "Barato"
+  },
+  {
+    "id": "W-ADJ15",
+    "type": "adjective",
+    "en": "Easy",
+    "es": "Fácil"
+  },
+  {
+    "id": "W-ADJ16",
+    "type": "adjective",
+    "en": "Difficult",
+    "es": "Difícil"
+  },
+  {
+    "id": "W-ADJ17",
+    "type": "adjective",
+    "en": "Strong",
+    "es": "Fuerte"
+  },
+  {
+    "id": "W-ADJ18",
+    "type": "adjective",
+    "en": "Weak",
+    "es": "Débil"
+  },
+  {
+    "id": "W-ADJ19",
+    "type": "adjective",
+    "en": "Clean",
+    "es": "Limpio"
+  },
+  {
+    "id": "W-ADJ20",
+    "type": "adjective",
+    "en": "Dirty",
+    "es": "Sucio"
+  }
+]

@@ -6,3 +6,4 @@ import "./list_sentences.js";
 import "./confirm_sentence.js";
 import "./roll_dice.js";
 import "./list_buttons.js";
+import "./score_tecker.js";

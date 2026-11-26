@@ -1,15 +1,18 @@
 import { confirm_game_button, game_rules_cont, game_cont, confirm_error } from "./getElementById.js";
 import { turns_play, players_play } from "./clicked_button.js";
-import { players_names } from "./getElementByName.js";
+import { players_textboxes } from "./getElementByName.js";
+export { players_names }
+
+let players_names = [];
 
 function confirm_game() {
-    let names = Array.from(players_names).map((input) => input.value.trim());
+    players_names = Array.from(players_textboxes).map((input) => input.value.trim());
 
     if (players_play === 0) {
         confirm_error.textContent = "Select the number of Players";
         return;
     }
-    if (names.includes("")) {
+    if (players_names.includes("")) {
         confirm_error.textContent = "Write All the Players Names";
         return;
     }

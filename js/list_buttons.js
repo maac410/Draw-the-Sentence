@@ -1,9 +1,9 @@
-import {title_cont, turns_cont, player_btn_cont, points_cont, select_button } from "./getElementById.js";
+import { title_cont, turns_cont, player_btn_cont, points_cont, select_button } from "./getElementById.js";
 
 let titles = ["Draw the Word!", "Draw The Sentence!", "Form the Sentence!"];
 let turns = [1, 2, 3, 4, 5, "Other"];
 let players = [1, 2, 3, 4, 5, "Other"];
-let points = [1, 0.5, -0.5, -1];
+let points = [1, 0.5, 0];
 
 function list_buttons(btn_name, array, container) {
     for (let element of array) {
